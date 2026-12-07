@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="inter.css">
+    <title>registration | intermediate</title>
+</head>
+<body>
+
+    <header>
+        <div class="user"><i class="fa-solid fa-user-plus"></i></div>
+        <div class="userHeader">
+            <h2>Registration Form</h2>
+            <p>create your account to continue</p>
+        </div>
+    </header>
+
+    <main>
+        <form action="">
+            <div class="form_container">
+                    <div class="input">
+                        <label for="fullName"><i class="fa-solid fa-user"></i>&nbsp;Full Name</label>
+                        <input type="text" id="fullName" name="User_fullNmae">
+                    </div>
+
+                    <div class="input">
+                        <label for="Email"><i class="fa-solid fa-envelope"></i>&nbsp;Email Address</label>
+                        <input type="email" id="Email" name="user_email">
+                    </div>
+
+                    <div class="input">
+                        <label for="Password"><i class="fa-solid fa-lock"></i>&nbsp;Password</label>
+                        <input type="password" id="Password" name="user_password">
+                    </div>
+
+                    <div class="input">
+                        <label for="ConfPass"><i class="fa-solid fa-lock"></i>&nbsp;Conform Password</label>
+                        <input type="password" id="ConfPass" name="conf_pass">
+                    </div>
+
+                    <div class="input">
+                        <label for="phone"><i class="fa-solid fa-phone"></i>&nbsp;Phone Number</label>
+                        <input type="tel" id="phone" name="user_phone">
+                    </div>
+
+                    <div class="input">
+                        <label for="Role"><i class="fa-solid fa-graduation-cap"></i>&nbsp;Select Role</label>
+                        <select name="role" id="Role">
+                            <option value="student">student</option>
+                            <option value="lecture" selected>lecture</option>
+                            <option value="others">others</option>
+                        </select>
+                    </div>
+
+                    <div class="input">
+                        <label for="Picture"><i class="fa-solid fa-image"></i>&nbsp;Upload Profile</label>
+                        <input type="file" id="Picture" name="myPicture">
+                    </div>
+
+                    <div class="input">
+                        <label for="Birth"><i class="fa-solid fa-calendar-days"></i>&nbsp;Date Of Birth</label>
+                        <input type="date" id="Birth" name="Date_of_Birth">
+                    </div>
+
+                    <div class="input">
+                        <p>Gender</p>
+                        <input type="radio" id="Male" name="male_gender" value="male">
+                        <label for="Male">Male</label>
+
+                        <input type="radio" id="Female" name="female_gender" value="female">
+                        <label for="Female">Female</label>
+
+                        <input type="radio" id="Other" name="other_gender" value="other">
+                        <label for="Other">Other</label>
+
+                    </div>
+
+
+            </div>
+
+            <button type="submit">Register</button>
+        </form>
+    </main>
+    
+</body>
+</html>

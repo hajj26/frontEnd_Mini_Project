@@ -1,0 +1,53 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(197, 219, 217);
+}
+
+:root {
+    --header_bg :  rgb(22, 19, 28);
+    --button_color :  rgb(42, 85, 240);
+}
+
+
+/*------------------------------------------------HEADER----------------------------------------------*/
+#currents {
+    color: gold;
+}
+#details {
+    font-size: smaller;
+}
+header {
+    display: grid;
+    grid-template-columns: repeat(2, 50%);
+    background-color: var(--header_bg);
+    padding-inline: 4%;
+    padding-block: 10px;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.exp {
+    margin-left: 3%;
+    color: white;
+}
+
+.right {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.right a, .right p {
+    color: white;
+    text-decoration: none;
+}
+.right p:last-child {
+    cursor: pointer;
+}

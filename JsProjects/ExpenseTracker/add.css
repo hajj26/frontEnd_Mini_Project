@@ -1,0 +1,129 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(197, 219, 217);
+}
+
+:root {
+    --header_bg :  rgb(22, 19, 28);
+    --button_color :  rgb(42, 85, 240);
+}
+
+
+/*------------------------------------------------HEADER----------------------------------------------*/
+#currents {
+    color: gold;
+}
+#details {
+    font-size: smaller;
+}
+header {
+    display: grid;
+    grid-template-columns: repeat(2, 50%);
+    background-color: var(--header_bg);
+    padding-inline: 4%;
+    padding-block: 10px;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.exp {
+    margin-left: 3%;
+    color: white;
+}
+
+.right {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.right a, .right p {
+    color: white;
+    text-decoration: none;
+}
+.right p:last-child {
+    cursor: pointer;
+}
+
+
+/*-----------------------------------------------MAIN---------------------------------------------------------*/
+
+main {
+    width: 70%;
+    background-color: white;
+    border-radius: 10px;
+    margin: 50px auto;
+    padding-top: 20px;
+}
+
+form {
+    border-collapse: separate;
+    padding-bottom: 20px;
+}
+.form_head {
+    display: flex;
+    align-items: center;
+    margin-left: 10%;
+    gap: 2%;
+    margin-bottom: 25px;    
+}
+
+.add_icon {
+    background-color: green;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.add_icon i {
+    font-size: 40px;
+    color: var(--button_color);
+}
+
+.form_data {
+    display: grid;
+    grid-template-columns: repeat(2,40%);
+    gap: 5%;
+    justify-content: center;
+}
+
+.data {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 25px;
+}
+.data input, .data select {
+    height: 30px;
+    outline: none;
+    padding-left: 8px;
+}
+
+button {
+    display: block;
+    width: 80%;
+    margin: 0 auto;
+    padding-block: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 40px;
+}
+
+#btn1 {
+    background-color: var(--button_color);
+    color: white;
+}
+#btn2:hover {
+    background-color: var(--button_color);
+    color: white;
+}

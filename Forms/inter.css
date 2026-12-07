@@ -1,0 +1,66 @@
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+:root {
+    --header_bg :  rgb(39, 39, 81);
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3%;
+    color: white;
+    background-color: var(--header_bg);
+}
+
+header div:first-child {
+    width: 30px;
+    height: 30px;
+}
+.user i {
+    font-size: 30px;
+}
+.userHeader p {
+    font-size: smaller;
+}
+
+/*-----------------------------------------MAIN--------------------------*/
+
+.form_container {
+    width: 90%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2,48%);
+    gap: 2%;
+    justify-content: center;
+    background-color: green;
+}
+
+input:not([type="radio"]):not([type="file"]) {
+    width: 80%;
+    height: 30px;
+    border-radius: 10px;
+    padding-left: 10px;
+    outline: none;
+}
+
+.input {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+select {
+    padding-left: 10px;
+    width: 80%;
+    height: 30px;
+    border-radius: 10px;
+}
+input#Picture {
+    width: 40%;
+}

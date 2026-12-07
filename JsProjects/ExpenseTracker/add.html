@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="add.css">
+    <title>Add | Expense Tracker</title>
+</head>
+<body>
+    
+    <header>
+        <div class="left">
+            <p><i class="fa-solid fa-wallet" style="color: gold; font-size: 20px;"></i></p>
+            <h4 class="exp">Expense Tracker</h4>
+        </div>
+
+        <div class="right">
+            <p style="font-size: smaller;"><a href="index.html"><i class="fa-solid fa-house" style="font-size: 15px;"></i>&nbsp;Home</a></p>
+            <p style="font-size: smaller;"><a href="" id="currents"><i class="fa-solid fa-plus" style="font-size: 15px;"></i>&nbsp;Add Expense</a></p>
+            <p style="font-size: smaller;"><a href=""><i class="fa-solid fa-chart-simple" style="font-size: 15px;"></i>&nbsp;Reports</a></p>
+            <p><i class="fa-solid fa-moon"></i></p>
+        </div>
+    </header>
+
+    <main>
+        <form action="">
+            <div class="form_head">
+                <div class="add_icon"><i class="fa-solid fa-circle-plus"></i></div>
+                <div>
+                    <h3>Add New Expense</h3>
+                    <p id="details">Enter Your Expense details below</p>
+                </div>
+            </div>
+
+            <div class="form_data">
+                <div class="data">
+                    <label for="amount">Amount($)</label>
+                    <input type="number" id="amount" name="amount" min="1" step="2" placeholder="Enter amount(eg. 50)">
+                </div>
+
+                <div class="data">
+                    <label for="categories">Category</label>
+                    <select name="category" id="categories">
+                        <option value="Food">Food</option>
+                        <option value="Transport">Transport</option>
+                        <option value="Bills">Bills</option>
+                        <option value="Shopping">Shopping</option>
+                        <option value="Entertainment">Entertainment</option>
+                    </select>
+                </div>
+
+                <div class="data">
+                    <label for="Date">Date</label>
+                    <input type="date" id="Date">
+                </div>
+
+                <div class="data">
+                    <label for="description">Description</label>
+                    <input type="text" id="description" placeholder="eg. Lunch at restaurant">
+                </div>
+            </div>
+
+            <button type="button" id="btn1"><i class="fa-solid fa-plus"></i>&nbsp;Add Expense</button>
+            <button type="button" id="btn2" onclick=""><i class="fa-solid fa-arrow-left"></i>&nbsp;Back to Home</button>
+
+        </form>
+    </main>
+</body>
+</html>
