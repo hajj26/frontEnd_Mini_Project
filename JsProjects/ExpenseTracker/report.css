@@ -97,3 +97,51 @@ nav {
     font-size: smaller;
     text-decoration: none;
 }
+
+.expense_info {
+    margin-inline: 3%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.draft {
+    display: flex;
+    gap: 20px;
+    border-radius: 10px;
+    padding-inline: 4%;
+    padding-block: 20px;
+}
+.draft div:first-child {
+    height: 35px;
+    width: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.draft div:first-child i {
+    font-size: 30px;
+}
+
+/*---------------------------------------TABLE---------------------------------------------------*/
+.table {
+    width: 96%;
+    margin: 20px auto;
+}
+table, th, td {
+    border-collapse: collapse;
+}
+table{
+    width: 100%;
+}
+thead {
+    background-color: var(--header_bg);
+    color: white;
+}
+td, th {
+    padding-block: 10px;
+}
+
+th {
+    font-size: smaller;
+}
